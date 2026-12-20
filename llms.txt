@@ -44,3 +44,8 @@
 ## Optional
 
 - [docs/ANALYZER_V0_12_STATUS.md](docs/ANALYZER_V0_12_STATUS.md): earlier analyzer status notes v0.12 through v0.21 follow the same naming pattern in docs/
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger

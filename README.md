@@ -891,3 +891,8 @@ The latest **locally verified** read-only Analyzer fixes incomplete/mixed report
 **Proven:** the owner's supplied USA uncensored ISO (`SLUS_216.13`) was converted to PS2 Classics `ISO.BIN.ENC`. Decrypting the result reproduced all **2,657,058,816 bytes** with the exact original SHA-256. The matching encrypted emulator CONFIG and launcher installer were prepared locally. **HEN hardware compatibility is still unverified**; earlier CFW hardware results do not establish it. The conversion preserves the supplied ISO; it does not independently verify its uncensor changes or restore content.
 
 See [PS3 HEN conversion: evidence, hashes, setup, and next hardware test](docs/PS3-HEN-CONVERSION.md). Game images and conversion binaries remain local.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger

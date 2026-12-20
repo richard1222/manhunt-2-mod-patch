@@ -9,8 +9,16 @@ repo — only our own tools and documentation. You need your own copy of
 the game to use any of this.
 
 Status: the seven-stage cumulative build was installed and hash-verified
-on the owner's PS3 (PS2ISO) on 2026-12-20. Hardware test is PENDING.
-Nothing here is claimed working until that test passes.
+on the owner's PS3 (PS2ISO) on 2026-12-20. Later the same day: unlock-all
+levels added (Stage 8), then the rating screen was removed at the owner's
+direction (Stage 9, installed and hash-verified), an original playable
+puppet variant was staged/installing (Stage 10), a Saber skin variant was
+staged (Stage 11), and a Leo-puppet + Danny-Saber variant entered build.
+Hardware test is PENDING for all of it. Nothing here is claimed working
+until that test passes.
+
+Agent index: [../llms.txt](../llms.txt) · [../AGENTS.md](../AGENTS.md) ·
+[README.md](README.md) (docs index) · [../README.md](../README.md)
 
 ## How we got here
 
@@ -107,6 +115,39 @@ resets if you reload a save, so v1 is a fresh-playthrough feature.
 As far as our deep dive found, innocent NPCs had been restored on PC
 before, but nobody had done this on PS2.
 
+### Stage 8 — Unlock all levels
+Scene Selection already exists in the front-end; its gate function
+(ELF VA 0x2AC6A0) returns a per-episode completed byte. Three words at
+the function entry force return 1, so all 16 episodes are selectable on
+any profile. Save data untouched. Diff: 10 bytes.
+
+### Stage 9 — Rating screen removed
+Owner direction: "You can take out the rating system. I think that's
+causing an issue." Stage 4's rating page and link removed from NEOMENU;
+the Mercy innocent-ending page re-hosted on the completed-save page so
+the ending stays reachable. Installed and hash-verified 2026-12-20
+(SHA-256 f0e743c48044a3418af47a0f5bfbfe3157be462bbc1b8ab99d29d5c0761174e0).
+Bisect order: rating out first; if it still fails, the Mercy/civilian
+ending comes out next — not before a reported failure.
+
+### Stage 10 — Original playable puppet (Danny)
+Frisbee, Danny's original puppet personality before Leo, survives on
+retail only as dialogue script commands; his model exists only in a
+leaked prototype and was not used. Instead: original-authored puppet
+textures (painted wooden face, hinged-jaw seams, pinstripe suit,
+bowtie, jointed hands) on Danny's model/skeleton/animations, all 24
+player body/head textures across every outfit and level copy.
+Executions unchanged. Cumulative on Stage 9. Staged/installing;
+hardware test pending.
+
+### Stage 11 — Saber skin variant (Danny)
+Original-authored textures matching the owner's Fate/stay night Saber
+reference (blue dress, silver armor, blonde bun/braid, ahoge) on
+Danny, all outfits. No ripped assets; a true model swap was assessed
+possible-with-limits and unproven (see convert-audit/skins-models.md).
+Staged, not installed; hardware test pending. A Leo-as-puppet +
+Danny-as-Saber variant is in build.
+
 ## Install and test status
 
 Installed 2026-12-20 to the owner's PS3 PS2ISO folder: XMB and Cobra
@@ -116,8 +157,10 @@ Final cumulative ISO SHA-256:
 5e4eb29cf21ff39048ac6921dbde518196d6daec1fd2f025e46208e58e80f09f
 Hardware test pending: Safe House first (Civvy, dumpster and vending in
 the auditorium, Desert Eagle instead of revolver), decapitation outside
-the two original levels, finish an episode for the rating page, fresh
-playthrough for the Mercy ending. Release decisions wait on that test.
+the two original levels, Scene Selection all 16 episodes selectable,
+finish an episode (no rating page after Stage 9; Mercy link on the
+completed-save page), fresh playthrough for the Mercy ending.
+Release decisions wait on that test.
 
 ## Conversion audit (2026-12-20)
 

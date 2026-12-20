@@ -1,0 +1,46 @@
+# Manhunt 2 (PS2) mod patch
+
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), an original playable puppet variant (staged/installing), a Saber skin variant (staged), and a Leo-puppet + Danny-Saber variant (building). No game files published; tools and documentation only; bring your own copy of the game. Nothing from December 2026 is hardware-verified yet.
+
+## Start here
+
+- [README.md](README.md): agent entry point, status table, repository map, original patch-layer documentation preserved below
+- [AGENTS.md](AGENTS.md): how scanning/building agents should navigate, build, test, and the non-negotiable boundaries
+- [docs/README.md](docs/README.md): structured documentation index
+
+## Restoration (December 2026)
+
+- [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md): seven cumulative stages (decapitation, Civvy innocent NPC, dumpster execution, rating screen, Desert Eagle graft, authored vending execution, authored Mercy ending), unlock-all, Stage 9 rating removal, puppet and Saber variants, install/test status, boundaries, credits
+- [docs/convert-audit/skins-models.md](docs/convert-audit/skins-models.md): skin conversion proven offline, model conversion possible-with-limits
+- [docs/convert-audit/cutscenes.md](docs/convert-audit/cutscenes.md): PSS movie swap feasible, custom muxer prototype, hardware acceptance unproven
+- [docs/convert-audit/plugins-sdk.md](docs/convert-audit/plugins-sdk.md): PC plugins mixed verdict, open-source SDKs only, 60fps unproven
+- [docs/convert-audit/nostalgia.md](docs/convert-audit/nostalgia.md): Nostalgia Modpack feature map (39 rows), not copied
+- [docs/convert-audit/cross-platform.md](docs/convert-audit/cross-platform.md): PS2/PSP/Wii/PC format comparison and beta documentation
+
+## Tools
+
+- [patch_iso.py](patch_iso.py): red-filter removal apply/verify/revert (hardware-confirmed)
+- [patch_60fps.py](patch_60fps.py): withdrawn 60 fps layer, audit/revert only
+- [patch_cutcontent.py](patch_cutcontent.py): read-only cut-content audit
+- [ps2iso.py](ps2iso.py): ISO9660 helper for the patch scripts
+- [tools/ps2-restoration/stage1_build_decap.py](tools/ps2-restoration/stage1_build_decap.py): Stage 1, decapitation gate NOP
+- [tools/ps2-restoration/stage2_build_civvy.py](tools/ps2-restoration/stage2_build_civvy.py): Stage 2, Civvy innocent NPC re-enable
+- [tools/ps2-restoration/stage3_build_dumpster.py](tools/ps2-restoration/stage3_build_dumpster.py): Stage 3, dumpster execution placement
+- [tools/ps2-restoration/stage4_build_rating.py](tools/ps2-restoration/stage4_build_rating.py): Stage 4, rating screen page (removed again in Stage 9)
+- [tools/ps2-restoration/stage5_build_deagle.py](tools/ps2-restoration/stage5_build_deagle.py): Stage 5, Desert Eagle graft into Safe House
+- [tools/ps2-restoration/stage6_build_vending.py](tools/ps2-restoration/stage6_build_vending.py): Stage 6, authored vending machine execution
+- [tools/ps2-restoration/stage7_build_ending.py](tools/ps2-restoration/stage7_build_ending.py): Stage 7, authored Mercy ending
+- [tools/ps2-restoration/pss_mux.py](tools/ps2-restoration/pss_mux.py): custom PSS cutscene muxer prototype
+- [tools/ps2-restoration/swap_prototype.py](tools/ps2-restoration/swap_prototype.py): cutscene directory-swap prototype
+
+## Research notes
+
+- [CUTCONTENT_FINDINGS.md](CUTCONTENT_FINDINGS.md): cut-content findings
+- [CUTCONTENT_NOTES.md](CUTCONTENT_NOTES.md): cut-content field notes
+- [CUTCONTENT_COMMUNITY_NOTES.md](CUTCONTENT_COMMUNITY_NOTES.md): community cut-content notes
+- [docs/PS3-HEN-CONVERSION.md](docs/PS3-HEN-CONVERSION.md): PS2 Classics/HEN conversion evidence, hardware unverified
+- [docs/ANALYZER_V0_22_STATUS.md](docs/ANALYZER_V0_22_STATUS.md): latest Restoration Analyzer status (private tool, synthetic tests, real ISOs untested)
+
+## Optional
+
+- [docs/ANALYZER_V0_12_STATUS.md](docs/ANALYZER_V0_12_STATUS.md): earlier analyzer status notes v0.12 through v0.21 follow the same naming pattern in docs/

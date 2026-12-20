@@ -1,7 +1,106 @@
-﻿![Platform](https://img.shields.io/badge/Platform-PS2-blue)
+![Platform](https://img.shields.io/badge/Platform-PS2-blue)
 ![Region](https://img.shields.io/badge/Region-USA-green)
 ![Serial](https://img.shields.io/badge/Serial-SLUS__216.13-orange)
-![Status](https://img.shields.io/badge/Status-Released-green)
+![Status](https://img.shields.io/badge/Status-Hardware_test_pending-yellow)
+
+# Manhunt 2 (PS2) mod patch — agent entry point
+
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with
+> Muse. Two bodies of work: (1) data-only patch layers (red-filter
+> removal, level list — hardware-confirmed), and (2) the December 2026
+> restoration: seven cumulative stages re-enabling/authoring cut content
+> from the owner's retail disc, plus unlock-all, an original playable
+> puppet, and a Saber skin variant. No game files are published; tools
+> and docs only. You need your own copy of the game.
+
+**Scanning agents start here:** [llms.txt](llms.txt) (machine-readable
+index), [AGENTS.md](AGENTS.md) (how to navigate, build, test, and what
+not to do), [docs/README.md](docs/README.md) (documentation index),
+[docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md)
+(restoration writeup), [docs/convert-audit/](docs/convert-audit/)
+(cross-platform conversion audit, five lane reports).
+
+## Status table (2026-12-20)
+
+Hardware-test honesty: "installed / hash-verified" means bytes verified
+on the owner's PS3. It does NOT mean working. Nothing from December
+2026 is hardware-verified until the owner's test passes.
+
+| Item | State | Hardware test |
+|------|-------|---------------|
+| Red-filter removal (`patch_iso.py`) | released | confirmed |
+| Level list recipe | released | confirmed |
+| 60 fps layer | withdrawn (targets are audio constants) | n/a |
+| Stage 1 decapitation everywhere | built, in cumulative ISO | pending |
+| Stage 2 Civvy innocent NPC (Safe House) | built, cumulative | pending |
+| Stage 3 dumpster execution placement | built, cumulative | pending |
+| Stage 4 rating screen page | built, then REMOVED in Stage 9 | pending |
+| Stage 5 Desert Eagle graft (Safe House) | built, cumulative | pending |
+| Stage 6 vending execution (authored original) | built, cumulative | pending |
+| Stage 7 Mercy ending (authored original) | built, cumulative | pending |
+| Stage 8 unlock all levels (Scene Selection) | built, cumulative | pending |
+| Stage 9 rating removed + unlock-all | installed, hash-verified on PS3 | pending |
+| Stage 10 original playable puppet (Danny) | staged / installing | pending |
+| Saber skin variant (Danny) | staged, not installed | pending |
+| Leo puppet + Danny Saber variant | building | pending |
+| Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
+| Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
+
+Bisect order if the restart issue recurs: rating already removed first;
+next variant removes the Mercy/civilian ending. Do not remove it before
+a reported failure.
+
+## Repository map
+
+| Path | What it is |
+|------|------------|
+| `llms.txt` | Machine-readable index for scanning agents |
+| `AGENTS.md` | Agent instructions: navigate, build, test, boundaries |
+| `README.md` | This file; original patch-layer docs preserved below |
+| `docs/README.md` | Documentation index |
+| `docs/PS2-RESTORATION-2026-12.md` | Seven-stage restoration + audit summary |
+| `docs/convert-audit/*.md` | Five conversion lane reports |
+| `docs/ANALYZER_V0_*_STATUS.md` | Restoration Analyzer status notes |
+| `docs/PS3-HEN-CONVERSION.md` | PS2 Classics/HEN conversion evidence |
+| `CUTCONTENT_*.md` | Cut-content field notes |
+| `patch_iso.py` | Red-filter removal apply/verify/revert |
+| `patch_60fps.py` | Withdrawn 60 fps layer audit/revert only |
+| `patch_cutcontent.py` | Read-only cut-content audit |
+| `ps2iso.py` | ISO9660 helper used by the patch scripts |
+| `tools/ps2-restoration/stage1..7_*.py` | Cumulative stage build scripts |
+| `tools/ps2-restoration/pss_mux.py` | Custom PSS cutscene muxer prototype |
+| `tools/ps2-restoration/swap_prototype.py` | Cutscene directory-swap prototype |
+
+## Build and test (summary)
+
+Full procedure in [AGENTS.md](AGENTS.md). Short version: Python 3, zero
+dependencies. Stage scripts operate on your own retail ISO; adjust paths
+at the top of each script. Every container parser must pass a
+byte-identical round-trip of the unmodified retail file before any edit.
+Diff-audit every stage against the previous stage. Installs to hardware
+require: backup of the live file, temp-name upload, download-back
+SHA-256 verification, then rename. Never claim "fixed/working" from
+offline verification — the hardware test settles it.
+
+## Boundaries (non-negotiable)
+
+- No leaked beta/prototype assets. If it only exists in a leak, it stays
+  out or gets authored original (vending execution, Mercy ending,
+  puppet, Saber skin are all original-authored).
+- No official/proprietary SDKs (Sony/Nintendo). Open-source equivalents
+  only: ps2dev, pspdev, devkitPro.
+- No other authors' mod files copied wholesale. Concepts credited,
+  features re-derived from the retail disc or authored original.
+- No game files in this repo: no ISOs, extracted textures/models/movies.
+- Plain readable text in all docs. No base64 blobs.
+
+---
+
+## Original patch layers (preserved documentation)
+
+The sections below are the original README, preserved verbatim for
+factual content, credits, and anchors.
+
 # Manhunt 2 (PS2) — data-only patches
 
 **Private analyzer status (2026-11-03):** [v0.22 synthetic-fixture verification and limitations](docs/ANALYZER_V0_22_STATUS.md). A report overwrite race in v0.21 could lose concurrent changes made after rollback backup but before publication. v0.22 adds a best-effort pre-publication fingerprint check (76/76 synthetic tests passed; three new regressions failed against v0.21). The four real game ISOs remain untested; publication is not crash-atomic or race-free.

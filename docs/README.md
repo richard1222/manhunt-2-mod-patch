@@ -9,6 +9,13 @@ Start: [../llms.txt](../llms.txt) · [../AGENTS.md](../AGENTS.md) ·
   cumulative stages, unlock-all, Stage 9 rating removal, puppet and
   Saber variants, install/test status, boundaries, credits.
 
+## Current state (late 2026-12-20)
+
+- [CURRENT-STATE-2026-12-20.md](CURRENT-STATE-2026-12-20.md) — detailed
+  honest status: seven stages, Mercy ending, unlock-all confirmed, rating
+  removed, Renai intro confirmed, Saber true-model v1-v5, mobster Leo,
+  usable Tommy gun in progress, Stage 14, weapons audit.
+
 ## Conversion audit (2026-12-20)
 
 - [convert-audit/skins-models.md](convert-audit/skins-models.md) —

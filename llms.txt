@@ -1,6 +1,6 @@
 # Manhunt 2 (PS2) mod patch
 
-> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), Stage 12 dirty-hobo Leo puppet + Danny Saber (installed), Stage 13 custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator), Stage 14 built/staged not installed. No game files published; tools and documentation only; bring your own copy of the game and your own intro clip.
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), Stage 12 dirty-hobo Leo puppet + Danny Saber (installed), Stage 13 custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator), Stage 14 built/staged not installed, unlock-all hardware-confirmed, Saber true-model swap v5 (clean authored body, legs/arms/upper-body fixes, in-engine cutscene copies replaced, PSS movie cutscenes cannot change, JustNerro CC-BY, v5 untested), mobster Leo (fedora/pinstripe/Tommy gun in hand, puppet direction dropped), usable Tommy gun building/testing in PCSX2 (not claimed working). No game files published; tools and documentation only; bring your own copy of the game and your own intro clip.
 
 ## Start here
 
@@ -10,6 +10,7 @@
 
 ## Restoration (December 2026)
 
+- [docs/CURRENT-STATE-2026-12-20.md](docs/CURRENT-STATE-2026-12-20.md): detailed current state late 2026-12-20 — seven stages, Mercy exact text/limits, unlock-all confirmed, rating removed, Renai intro confirmed, Saber v1-v5, mobster Leo, usable Tommy in progress, Stage 14, weapons audit, first-documented combo claim pending hardware test
 - [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md): seven cumulative stages (decapitation, Civvy innocent NPC, dumpster execution, rating screen, Desert Eagle graft, authored vending execution, authored Mercy ending), unlock-all, Stage 9 rating removal, puppet and Saber variants, install/test status, boundaries, credits
 - [docs/convert-audit/skins-models.md](docs/convert-audit/skins-models.md): skin conversion proven offline, model conversion possible-with-limits
 - [docs/convert-audit/cutscenes.md](docs/convert-audit/cutscenes.md): PSS movie swap; custom muxer hardware acceptance CONFIRMED 2026-12-20 (Stage 13)

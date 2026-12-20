@@ -9,14 +9,16 @@
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
 > removal, level list — hardware-confirmed), and (2) the December 2026
 > restoration: cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all, an original dirty-hobo
-> Leo puppet, a Danny Saber skin, and a custom intro movie swap
+> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (v5),
+> mobster Leo with a Tommy gun, a usable Tommy gun in progress, and a custom intro movie swap
 > HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
 > and docs only. You need your own copy of the game.
 
 **Scanning agents start here:** [llms.txt](llms.txt) (machine-readable
 index), [AGENTS.md](AGENTS.md) (how to navigate, build, test, and what
 not to do), [docs/README.md](docs/README.md) (documentation index),
+[docs/CURRENT-STATE-2026-12-20.md](docs/CURRENT-STATE-2026-12-20.md)
+(detailed current state, late 2026-12-20),
 [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md)
 (restoration writeup), [docs/convert-audit/](docs/convert-audit/)
 (cross-platform conversion audit, five lane reports).
@@ -43,13 +45,16 @@ remain pending until the owner's test passes.
 | Stage 5 Desert Eagle graft (Safe House) | built, cumulative | pending |
 | Stage 6 vending execution (authored original) | built, cumulative | pending |
 | Stage 7 Mercy ending (authored original) | built, cumulative | pending |
-| Stage 8 unlock all levels (Scene Selection) | built, cumulative | pending |
+| Stage 8 unlock all levels (Scene Selection) | built, cumulative | **CONFIRMED 2026-12-20** |
 | Stage 9 rating removed + unlock-all | installed, hash-verified on PS3 | pending |
 | Stage 10 original playable puppet (Danny) | superseded by Stage 11/12 | n/a |
 | Stage 11 Leo puppet + Danny Saber | superseded by Stage 12 | n/a |
 | Stage 12 dirty hobo Leo puppet + Danny Saber | installed, hash-verified on PS3 | in Stage 13 test below |
 | Stage 13 custom intro movie swap | installed, hash-verified on PS3 | **CONFIRMED 2026-12-20** |
 | Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | built, staged, NOT installed | pending |
+| Saber true-model swap v1-v5 (JustNerro CC-BY, cutscene copies, PSS limit) | v5 staged, NOT installed | pending |
+| Mobster Leo (fedora/pinstripe/Tommy in hand; puppet dropped) | staged, PCSX2 boot clean, Leo unsighted | pending |
+| Usable Tommy gun (SMG graft, Leo level) | building/testing in PCSX2 | not claimed working |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
 

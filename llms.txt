@@ -1,6 +1,6 @@
 # Manhunt 2 (PS2) mod patch
 
-> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), an original playable puppet variant (staged/installing), a Saber skin variant (staged), and a Leo-puppet + Danny-Saber variant (building). No game files published; tools and documentation only; bring your own copy of the game. Nothing from December 2026 is hardware-verified yet.
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), Stage 12 dirty-hobo Leo puppet + Danny Saber (installed), Stage 13 custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator), Stage 14 built/staged not installed. No game files published; tools and documentation only; bring your own copy of the game and your own intro clip.
 
 ## Start here
 
@@ -12,7 +12,7 @@
 
 - [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md): seven cumulative stages (decapitation, Civvy innocent NPC, dumpster execution, rating screen, Desert Eagle graft, authored vending execution, authored Mercy ending), unlock-all, Stage 9 rating removal, puppet and Saber variants, install/test status, boundaries, credits
 - [docs/convert-audit/skins-models.md](docs/convert-audit/skins-models.md): skin conversion proven offline, model conversion possible-with-limits
-- [docs/convert-audit/cutscenes.md](docs/convert-audit/cutscenes.md): PSS movie swap feasible, custom muxer prototype, hardware acceptance unproven
+- [docs/convert-audit/cutscenes.md](docs/convert-audit/cutscenes.md): PSS movie swap; custom muxer hardware acceptance CONFIRMED 2026-12-20 (Stage 13)
 - [docs/convert-audit/plugins-sdk.md](docs/convert-audit/plugins-sdk.md): PC plugins mixed verdict, open-source SDKs only, 60fps unproven
 - [docs/convert-audit/nostalgia.md](docs/convert-audit/nostalgia.md): Nostalgia Modpack feature map (39 rows), not copied
 - [docs/convert-audit/cross-platform.md](docs/convert-audit/cross-platform.md): PS2/PSP/Wii/PC format comparison and beta documentation

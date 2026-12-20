@@ -1,16 +1,17 @@
 ![Platform](https://img.shields.io/badge/Platform-PS2-blue)
 ![Region](https://img.shields.io/badge/Region-USA-green)
 ![Serial](https://img.shields.io/badge/Serial-SLUS__216.13-orange)
-![Status](https://img.shields.io/badge/Status-Hardware_test_pending-yellow)
+![Status](https://img.shields.io/badge/Status-Intro_hardware_confirmed-brightgreen)
 
 # Manhunt 2 (PS2) mod patch — agent entry point
 
 > Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
 > removal, level list — hardware-confirmed), and (2) the December 2026
-> restoration: seven cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all, an original playable
-> puppet, and a Saber skin variant. No game files are published; tools
+> restoration: cumulative stages re-enabling/authoring cut content
+> from the owner's retail disc, plus unlock-all, an original dirty-hobo
+> Leo puppet, a Danny Saber skin, and a custom intro movie swap
+> HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
 > and docs only. You need your own copy of the game.
 
 **Scanning agents start here:** [llms.txt](llms.txt) (machine-readable
@@ -23,8 +24,8 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 ## Status table (2026-12-20)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified
-on the owner's PS3. It does NOT mean working. Nothing from December
-2026 is hardware-verified until the owner's test passes.
+on the owner's PS3. It does NOT mean working. Stage 13's intro is hardware-confirmed (below); other December stages
+remain pending until the owner's test passes.
 
 | Item | State | Hardware test |
 |------|-------|---------------|
@@ -40,11 +41,50 @@ on the owner's PS3. It does NOT mean working. Nothing from December
 | Stage 7 Mercy ending (authored original) | built, cumulative | pending |
 | Stage 8 unlock all levels (Scene Selection) | built, cumulative | pending |
 | Stage 9 rating removed + unlock-all | installed, hash-verified on PS3 | pending |
-| Stage 10 original playable puppet (Danny) | staged / installing | pending |
-| Saber skin variant (Danny) | staged, not installed | pending |
-| Leo puppet + Danny Saber variant | building | pending |
+| Stage 10 original playable puppet (Danny) | superseded by Stage 11/12 | n/a |
+| Stage 11 Leo puppet + Danny Saber | superseded by Stage 12 | n/a |
+| Stage 12 dirty hobo Leo puppet + Danny Saber | installed, hash-verified on PS3 | in Stage 13 test below |
+| Stage 13 custom intro movie swap | installed, hash-verified on PS3 | **CONFIRMED 2026-12-20** |
+| Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | built, staged, NOT installed | pending |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
+
+## First documented custom intro swap on PS3's PS2 emulator (2026-12-20)
+
+Stage 13 replaced Manhunt 2's boot intro (`/MOVIES/STINGER.PSS`) with a
+custom-authored PSS movie, and Richard hardware-confirmed it on his PS3
+(PS2 netemu) on 2026-12-20: the custom intro played and the game loaded.
+To our knowledge this is the **first documented** custom intro-video swap
+running on the PS3's PS2 emulator (custom PS2 intro videos were previously
+documented in PCSX2). "First documented" is the claim — not absolute first
+ever; someone may have done it privately.
+
+Method (no copyrighted video/audio in this repo; bring your own clip):
+
+- Retail slot: `STINGER.PSS`, 8.575 s, capacity 8,112,128 B. The source
+  clip was trimmed to the exact retail duration (257 frames).
+- Custom PSS mux (`tools/ps2-restoration/pss_mux_general.py`): MPEG-2
+  720x480, SAR 8:9 (DAR 4:3), 30000/1001 fps, 6 Mbit/s; 16:9 source
+  letterboxed (scale 720x360 + pad) so nothing is cropped.
+- Audio: PCM s16le 48 kHz stereo in the Sony SShd/SSbd private stream,
+  short fade in/out.
+- In-place overwrite of the STINGER extent, slack zeroed, ISO9660
+  directory size updated; diff vs Stage 12 confined to that extent plus
+  directory size bytes. Sequence header byte-identical to retail.
+- Stage 13 ISO SHA-256:
+  `322a3e8473a8d4d59f0a372394183788111e624d209834882eb1207a974ec4f7`
+  (cumulative on Stage 12 `436e927f...`, installed hash-verified, then
+  hardware-confirmed by the owner).
+
+Stage 12 (dirty hobo Leo puppet + Danny Saber, original art, textures
+only) SHA-256:
+`436e927f154daffb0683e1ea6c277a19b38cf386fd39c70648ded3517b1432a3`
+
+Stage 14 (Red Light dumpster/vending environmental executions,
+camera-shake-off, skip-legal screens, credits page, wider TVP execution
+cameras; harder AI and weapon placement deliberately excluded) is built
+and staged, NOT installed, hardware test pending. SHA-256:
+`c81a16db7629ea6190d05140aeda577d37c3968fe65ec3a1477388785ea2ddf6`
 
 Bisect order if the restart issue recurs: rating already removed first;
 next variant removes the Mercy/civilian ending. Do not remove it before
@@ -69,6 +109,8 @@ a reported failure.
 | `ps2iso.py` | ISO9660 helper used by the patch scripts |
 | `tools/ps2-restoration/stage1..7_*.py` | Cumulative stage build scripts |
 | `tools/ps2-restoration/pss_mux.py` | Custom PSS cutscene muxer prototype |
+| `tools/ps2-restoration/pss_mux_general.py` | Generalised PSS muxer used for the confirmed Stage 13 intro |
+| `tools/ps2-restoration/stage13_build_intro.py` | Stage 13 intro-swap build (bring your own clip) |
 | `tools/ps2-restoration/swap_prototype.py` | Cutscene directory-swap prototype |
 
 ## Build and test (summary)

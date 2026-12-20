@@ -300,3 +300,34 @@ used here, regardless of where they circulate.
 - PSP: [pspdev/pspsdk](https://github.com/pspdev/pspsdk)
 - Wii: [devkitPro/libogc](https://github.com/devkitPro/libogc)
   (devkitPPC toolchain via devkitPro)
+
+
+## Stages 12-14 (2026-12-20)
+
+### Stage 12 - dirty hobo Leo puppet + Danny Saber (installed)
+Original art only (nasty_puppet_art.py): cracked/chipped painted wood,
+hollow black eyes, ear-to-ear grin, stained patched hobo clothes, rope
+belt, dirt/grime/blood. All 26 Leo textures repainted; Danny Saber
+textures unchanged from Stage 11. Installed hash-verified on PS3.
+SHA-256 `436e927f154daffb0683e1ea6c277a19b38cf386fd39c70648ded3517b1432a3`
+
+### Stage 13 - custom intro movie swap (HARDWARE-CONFIRMED 2026-12-20)
+Boot intro `/MOVIES/STINGER.PSS` (8.575 s slot, 8,112,128 B capacity)
+replaced in place with a custom PSS: MPEG-2 720x480 SAR 8:9, 30000/1001,
+6 Mbit/s, 16:9 source letterboxed, PCM s16le 48 kHz stereo in Sony
+SShd/SSbd private stream, trimmed to exact retail duration (257 frames).
+Tools: `tools/ps2-restoration/pss_mux_general.py`,
+`tools/ps2-restoration/stage13_build_intro.py`. No copyrighted clip in
+this repo - bring your own.
+Richard hardware-confirmed on his PS3 (PS2 netemu) 2026-12-20: custom
+intro played, game loaded. First documented custom intro swap on PS3's
+PS2 emulator (previously documented in PCSX2); "first documented", not
+absolute first ever.
+SHA-256 `322a3e8473a8d4d59f0a372394183788111e624d209834882eb1207a974ec4f7`
+
+### Stage 14 - built/staged, NOT installed, test pending
+Red Light dumpster + vending environmental executions, camera-shake-off,
+skip-legal screens, credits page, wider TVP execution cameras. Harder AI
+and weapon placement deliberately excluded. Known limit: Red Light
+dumpster prop reads as a wooden box (real model chunk would not graft).
+SHA-256 `c81a16db7629ea6190d05140aeda577d37c3968fe65ec3a1477388785ea2ddf6`

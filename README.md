@@ -9,8 +9,9 @@
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
 > removal, level list — hardware-confirmed), and (2) the December 2026
 > restoration: cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (v5),
-> mobster Leo with a Tommy gun, a usable Tommy gun in progress, and a custom intro movie swap
+> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (v6 installed in Stage 23; v7 arms fix staged),
+> mobster Leo with a Tommy gun (outfit landed, geometry/crash under audit),
+> and a custom intro movie swap
 > HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
 > and docs only. You need your own copy of the game.
 
@@ -30,8 +31,9 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 ## Status table (2026-12-20)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified
-on the owner's PS3. It does NOT mean working. Stage 13's intro is hardware-confirmed (below); other December stages
-remain pending until the owner's test passes.
+on the owner's PS3. It does NOT mean working. Stage 13's intro and unlock-all are hardware-confirmed; Stage 23 was
+installed and hardware-tested 2026-12-20 with failures recorded below.
+Nothing staged is claimed working until the owner's test passes.
 
 | Item | State | Hardware test |
 |------|-------|---------------|
@@ -51,10 +53,20 @@ remain pending until the owner's test passes.
 | Stage 11 Leo puppet + Danny Saber | superseded by Stage 12 | n/a |
 | Stage 12 dirty hobo Leo puppet + Danny Saber | installed, hash-verified on PS3 | in Stage 13 test below |
 | Stage 13 custom intro movie swap | installed, hash-verified on PS3 | **CONFIRMED 2026-12-20** |
-| Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | built, staged, NOT installed | pending |
-| Saber true-model swap v1-v5 (JustNerro CC-BY, cutscene copies, PSS limit) | v5 staged, NOT installed | pending |
-| Mobster Leo (fedora/pinstripe/Tommy in hand; puppet dropped) | staged, PCSX2 boot clean, Leo unsighted | pending |
-| Usable Tommy gun (SMG graft, Leo level) | building/testing in PCSX2 | not claimed working |
+
+
+
+
+| Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | included in Stage 23 | pending full test |
+| Saber true-model swap v6 (JustNerro CC-BY, cutscene copies, PSS limit) | installed in Stage 23 | arms sit in air at shoulders — FAILED, v7 staged |
+| Saber v7 arms fix | staged, NOT installed; emulator in-motion check blocked (Continue crash also on base) | pending |
+| Mobster Leo (fedora/pinstripe/Tommy; puppet dropped) | installed in Stage 23 | outfit/colors landed; geometry puppet/polygon rough-draft — FAILED look |
+| Leo Safe House crash | whole PS3 crashed in Leo's Safe House part | under audit: container/normals, Tommy, Desert Eagle, vending, dumpster, Mercy |
+| Mercy ending interaction | suspect in Safe House crash audit | kept unless evidence/test shows issue |
+| Intro audio | first fix in Stage 23 still sounds bad on TV — FAILED | Stage 24 redo staged, NOT installed |
+| Stage 23 combined ISO | installed, hash-verified, hardware-tested 2026-12-20 | failures above; do not relaunch Safe House yet |
+| Secret/deleted levels | no hidden level on disc (names only: History Museum, Sorority House, New House, bonus) | authored recreations from retail assets in progress |
+| Usable Tommy gun (SMG graft, Leo level) | in Stage 23 | firing untested (Safe House crashed first) |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
 
@@ -98,6 +110,26 @@ and staged, NOT installed, hardware test pending. SHA-256:
 Bisect order if the restart issue recurs: rating already removed first;
 next variant removes the Mercy/civilian ending. Do not remove it before
 a reported failure.
+
+## First-documented claim — wording and exclusions
+
+Based on public search (GitHub, ModDB, Nexus, LibertyCity, GameBanana,
+YouTube, forums, archive.org, Reddit, PSX-Place, Brewology), this build
+appears to be the first documented Manhunt 2 PS2 ISO with original
+custom-geometry character replacements (mobster Leo with Tommy graft and
+Saber) plus a custom PSS intro verified on PS3 netemu. Exclusions: it is
+NOT the first PS2 model swap or PS2 ISO model editing (earlier beta-asset
+restores/grafts exist), PC custom skins/full replacements are numerous
+since 2015, PSS swapping is an established PS2 technique, and no mobster/
+Al Capone/Tommy-gun Leo was found anywhere. The Mercy kill/spare ending
+appears first documented based on search; full-playthrough proof pending.
+Never claim absolute "first in the world" without "documented based on
+search" and these exclusions. Claim lands only after Leo looks finished
+and hardware/full-playthrough tests pass.
+
+Saber model credit: JustNerro (CC-BY, Sketchfab), supplied by Richard.
+Character IP remains Type-Moon's; personal mod. Discord:
+https://discord.gg/kxjXMva2NG
 
 ## Repository map
 

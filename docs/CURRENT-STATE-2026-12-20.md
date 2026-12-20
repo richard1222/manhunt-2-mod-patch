@@ -164,3 +164,37 @@ not a guarantee nobody did it privately.
   everything here was rebuilt from Richard's retail disc or authored.
 - Credits preserved: JustNerro (CC-BY) Saber source model; see README and
   docs/PS2-RESTORATION-2026-12.md for full credits.
+
+
+## Update — Stage 23 hardware test and staged fixes (2026-12-20 morning)
+
+Stage 23 combined ISO (Saber v6, mobster Leo all copies, usable Tommy,
+first intro-audio fix, Stage 14, unlock-all, rating removed, Mercy,
+restoration stages, uncensoring, god mode, infinite ammo) was installed
+and hash-verified on Richard's PS3, then hardware-tested by Richard:
+
+- Intro plays, but audio still sounds bad on TV speakers. First stereo/
+  louder fix FAILED. Stage 24 audio redo (all-intra MPEG-2 matching
+  retail timing/lead, gentler gain) is built and staged, NOT installed.
+- Leo outfit/colors landed (mobster reads), but whole model looks
+  puppet-like / triangular polygons / early-alpha rough draft. Leading
+  hypothesis: damaged/flattened vertex normals from generic tooling.
+  Geometry/crash rebuild in progress, emulator-first, no rough previews.
+- Safe House (Leo's part) crashed the entire PS3. Full suspect audit in
+  progress: Leo container integrity, Tommy graft, Desert Eagle graft,
+  vending execution, dumpster execution, decap gate, and Mercy-ending
+  script interaction (Richard's suspect). Mercy stays unless evidence
+  or his test shows it is an issue. Do not relaunch Safe House yet.
+- Saber arms sit in the air at the shoulders. v7 arms fix staged, NOT
+  installed; arms in motion not yet emulator-verified (Continue
+  Treatment crashes in PCSX2 on both v7 and the prior base control).
+- Tommy-gun firing remains untested.
+- Secret/deleted levels audit: no hidden level exists on the disc —
+  exactly 16 level folders, all in Scene Selection. History Museum,
+  Sorority House, New House, original ending and bonus levels survive
+  as names only; geometry/scripts stripped. Authored recreations from
+  retail assets (labeled recreations, not restored originals) are in
+  progress at Richard's direction.
+- First-documented wording with exclusions is in README.md. No ISO,
+  game files, or leaked material are published. Discord:
+  https://discord.gg/kxjXMva2NG · Saber model by JustNerro (CC-BY).

@@ -21,6 +21,10 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 (restoration writeup), [docs/convert-audit/](docs/convert-audit/)
 (cross-platform conversion audit, five lane reports).
 
+## Download
+
+**[Latest release: v2.0 — December 2026 Restoration](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0)** — tools/scripts/docs package, no game files. Full detailed notes: [docs/RELEASE-v2.0.md](docs/RELEASE-v2.0.md). Previous: [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0).
+
 ## Status table (2026-12-20)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified

@@ -9,7 +9,7 @@
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
 > removal, level list — hardware-confirmed), and (2) the December 2026
 > restoration: cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (Stage 42 staged only, not installed; Richard chose 2026-12-21 to keep iterating),
+> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (Stage 45 floating-arms shoulder fix + gun-grip staged only on Neptune, NOT on PS3; Richard said 2026-12-21 not to put builds on the PS3 until everything is done), the Desert Eagle brought back 2026-12-21 from retail PS2 sources only (Stage 46 staged only; gun sighted in hand and L1 aim works in emulator, but R1 fire freezes — identically on the retail-cheats control — so fire is NOT claimed working; freeze under investigation),
 > mobster Leo with a Tommy gun (human-looking in emulator; gun-in-hand/firing unproven),
 > and a custom intro movie swap
 > HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
@@ -26,14 +26,15 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 
 ## Download
 
-**[Latest release: v2.1 — December 2026 Restoration status + tools update](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.1)** — tools/scripts/docs package, no game files, Python scripts (no .exe). Full detailed notes: [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md). Previous: [v2.0](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0) (notes superseded where they conflict), [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0).
+**[Latest release: v2.1 — December 2026 Restoration status + tools update](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.1)** — tools/scripts/docs package, no game files, Python scripts (no .exe). Full detailed notes: [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md). Previous: [v2.0](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0) (notes superseded where they conflict), [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0). Note: v2.1 predates Stages 43-46 and the error logger below — it does not include them; this README status is newer than the v2.1 download.
 
 ## Status table (2026-12-21)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified
 on the owner's PS3. It does NOT mean working. The intro and unlock-all are
-hardware-confirmed. Stage 42 is staged only, NOT installed, and Richard
-chose on 2026-12-21 to keep iterating rather than install it yet.
+hardware-confirmed. Stages 43-46 are staged only on Neptune, NOT
+installed on the PS3, and Richard said on 2026-12-21 not to put builds
+on the PS3 until everything is done.
 Nothing staged is claimed working until the owner's test passes.
 Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 
@@ -46,7 +47,7 @@ Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 | Stage 2 Civvy innocent NPC (Safe House) | built, cumulative | pending |
 | Stage 3 dumpster execution placement | built, cumulative | pending |
 | Stage 4 rating screen page | built, then REMOVED in Stage 9 | pending |
-| Stage 5 Desert Eagle graft (Safe House) | DROPPED 2026-12-20 at owner's direction; not a current feature | n/a |
+| Stage 5 Desert Eagle graft (Safe House) | dropped 2026-12-20, brought back 2026-12-21 (Stage 46, retail PS2 graft only — no prototype material used); staged only, NOT on PS3; gun sighted in hand, L1 aim works in emulator, R1 fire freezes identically on Stage 45 and the retail-cheats control, fire NOT claimed working, freeze under investigation | pending |
 | Stage 6 vending execution (authored original) | built, cumulative | pending |
 | Stage 7 Mercy ending (authored original) | built, cumulative | pending |
 | Stage 8 unlock all levels (Scene Selection) | built, cumulative | **CONFIRMED 2026-12-20** |
@@ -60,18 +61,20 @@ Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 
 
 | Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | included in Stage 23 | pending full test |
-| Saber true-model swap (JustNerro CC-BY, cutscene copies, PSS limit) | Stage 42 staged only, NOT installed; keep iterating | Stage 39 installed and rejected by owner; 40-42 emulator only |
+| Saber true-model swap (JustNerro CC-BY, cutscene copies, PSS limit) | Stage 45 staged only on Neptune, NOT on PS3; keep iterating | Stage 39 installed and rejected by owner; 40-45 emulator only |
 | Saber Stages 40-42 (fingered hands, face/head, Safe House cutscene face repair) | staged, NOT installed; emulator-tested | pending; cutscene camera never clearly shows face, proof is exact-copy render |
+| Saber Stages 43-45 (face/hands, floating-arms shoulder fix, gun-grip) | staged only on Neptune, NOT on PS3; Stage 44 Safe House idle/walk/turn showed connected shoulders, no floating gap, in emulator; Stage 45 cutscene checked; gun check: L1 aim works, R1 fire freezes Stage 45 and the retail-cheats control identically (fire not claimed working), grip at idle inconclusive from back view | pending |
 | Mobster Leo (fedora/pinstripe/Tommy; puppet dropped) | retail geometry, human-looking in emulator | gun-in-hand/firing unproven |
-| Safe House loading | loads in PCSX2 in Stages 38-42, no crash/Danny revert in Stage 42 runs | PS3 verdict pending for current build |
+| Safe House loading | loads in PCSX2 in Stages 38-45; Stage 46 Desert Eagle sighted in hand, L1 aim works, R1 fire freezes (also on retail-cheats control; under investigation) | PS3 verdict pending for current build |
 | Mercy ending interaction | kept unless owner's test shows an issue | full playthrough pending |
 | Intro audio | still sounds bad on TV — FAILED | retail-timing redo staged, NOT installed, unproven |
-| Stage 42 combined ISO | staged only, NOT installed, SHA-256 a1e7e722... | pending; owner chose keep iterating 2026-12-21 |
+| Stage 45 combined ISO | staged only on Neptune, NOT on PS3, SHA-256 c0a413e2b8e51c673e0f702299da2f09dca224d421667e3b8340020113699106 | pending; owner said no PS3 builds until everything is done (2026-12-21) |
+| Stage 46 Desert Eagle ISO | staged only on Neptune, NOT on PS3, SHA-256 77890dd953eb32142cd0c3685ce2f8e09453fba0b97ea9a3b115060e6308d69b; credits entry restored, gun components audited present from retail PS2 sources | pending; R1 fire freeze under investigation (also on retail-cheats control) |
 | Secret/deleted levels | no hidden level on disc; four retail-donor recreations staged/listed in Relive | History Museum hung in one emulator check |
 | Usable Tommy gun (SMG graft, Leo level) | in cumulative build; texture dark in-room | Leo gun-in-hand/firing unproven |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
-| Real-time error logger (Manhunt 2 + GTA San Andreas) | in progress 2026-12-21, extending mh2-crashlog-tool | not claimed built/tested/published |
+| Real-time error logger (Manhunt 2 + GTA San Andreas) | built and tested 2026-12-21 on both games, extending mh2-crashlog-tool: live PCSX2 log watcher + PINE memory watchpoints (polling); NO EE code injection, no register/PC read; not published | emulator-tested only |
 
 ## First documented custom intro swap on PS3's PS2 emulator (2026-12-20)
 

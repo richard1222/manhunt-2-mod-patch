@@ -9,8 +9,8 @@
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
 > removal, level list — hardware-confirmed), and (2) the December 2026
 > restoration: cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (v6 installed in Stage 23; v7 arms fix staged),
-> mobster Leo with a Tommy gun (outfit landed, geometry/crash under audit),
+> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (Stage 42 staged only, not installed; Richard chose 2026-12-21 to keep iterating),
+> mobster Leo with a Tommy gun (human-looking in emulator; gun-in-hand/firing unproven),
 > and a custom intro movie swap
 > HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
 > and docs only. You need your own copy of the game.
@@ -26,14 +26,16 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 
 ## Download
 
-**[Latest release: v2.0 — December 2026 Restoration](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0)** — tools/scripts/docs package, no game files. Full detailed notes: [docs/RELEASE-v2.0.md](docs/RELEASE-v2.0.md). Previous: [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0).
+**[Latest release: v2.1 — December 2026 Restoration status + tools update](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.1)** — tools/scripts/docs package, no game files, Python scripts (no .exe). Full detailed notes: [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md). Previous: [v2.0](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0) (notes superseded where they conflict), [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0).
 
-## Status table (2026-12-20)
+## Status table (2026-12-21)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified
-on the owner's PS3. It does NOT mean working. Stage 13's intro and unlock-all are hardware-confirmed; Stage 23 was
-installed and hardware-tested 2026-12-20 with failures recorded below.
+on the owner's PS3. It does NOT mean working. The intro and unlock-all are
+hardware-confirmed. Stage 42 is staged only, NOT installed, and Richard
+chose on 2026-12-21 to keep iterating rather than install it yet.
 Nothing staged is claimed working until the owner's test passes.
+Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 
 | Item | State | Hardware test |
 |------|-------|---------------|
@@ -44,7 +46,7 @@ Nothing staged is claimed working until the owner's test passes.
 | Stage 2 Civvy innocent NPC (Safe House) | built, cumulative | pending |
 | Stage 3 dumpster execution placement | built, cumulative | pending |
 | Stage 4 rating screen page | built, then REMOVED in Stage 9 | pending |
-| Stage 5 Desert Eagle graft (Safe House) | built, cumulative | pending |
+| Stage 5 Desert Eagle graft (Safe House) | DROPPED 2026-12-20 at owner's direction; not a current feature | n/a |
 | Stage 6 vending execution (authored original) | built, cumulative | pending |
 | Stage 7 Mercy ending (authored original) | built, cumulative | pending |
 | Stage 8 unlock all levels (Scene Selection) | built, cumulative | **CONFIRMED 2026-12-20** |
@@ -58,17 +60,18 @@ Nothing staged is claimed working until the owner's test passes.
 
 
 | Stage 14 Red Light env-exec, shake-off, skip-legal, credits, TVP cams | included in Stage 23 | pending full test |
-| Saber true-model swap v6 (JustNerro CC-BY, cutscene copies, PSS limit) | installed in Stage 23 | arms sit in air at shoulders — FAILED, v7 staged |
-| Saber v7 arms fix | staged, NOT installed; emulator in-motion check blocked (Continue crash also on base) | pending |
-| Mobster Leo (fedora/pinstripe/Tommy; puppet dropped) | installed in Stage 23 | outfit/colors landed; geometry puppet/polygon rough-draft — FAILED look |
-| Leo Safe House crash | whole PS3 crashed in Leo's Safe House part | under audit: container/normals, Tommy, Desert Eagle, vending, dumpster, Mercy |
-| Mercy ending interaction | suspect in Safe House crash audit | kept unless evidence/test shows issue |
-| Intro audio | first fix in Stage 23 still sounds bad on TV — FAILED | Stage 24 redo staged, NOT installed |
-| Stage 23 combined ISO | installed, hash-verified, hardware-tested 2026-12-20 | failures above; do not relaunch Safe House yet |
-| Secret/deleted levels | no hidden level on disc (names only: History Museum, Sorority House, New House, bonus) | authored recreations from retail assets in progress |
-| Usable Tommy gun (SMG graft, Leo level) | in Stage 23 | firing untested (Safe House crashed first) |
+| Saber true-model swap (JustNerro CC-BY, cutscene copies, PSS limit) | Stage 42 staged only, NOT installed; keep iterating | Stage 39 installed and rejected by owner; 40-42 emulator only |
+| Saber Stages 40-42 (fingered hands, face/head, Safe House cutscene face repair) | staged, NOT installed; emulator-tested | pending; cutscene camera never clearly shows face, proof is exact-copy render |
+| Mobster Leo (fedora/pinstripe/Tommy; puppet dropped) | retail geometry, human-looking in emulator | gun-in-hand/firing unproven |
+| Safe House loading | loads in PCSX2 in Stages 38-42, no crash/Danny revert in Stage 42 runs | PS3 verdict pending for current build |
+| Mercy ending interaction | kept unless owner's test shows an issue | full playthrough pending |
+| Intro audio | still sounds bad on TV — FAILED | retail-timing redo staged, NOT installed, unproven |
+| Stage 42 combined ISO | staged only, NOT installed, SHA-256 a1e7e722... | pending; owner chose keep iterating 2026-12-21 |
+| Secret/deleted levels | no hidden level on disc; four retail-donor recreations staged/listed in Relive | History Museum hung in one emulator check |
+| Usable Tommy gun (SMG graft, Leo level) | in cumulative build; texture dark in-room | Leo gun-in-hand/firing unproven |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
+| Real-time error logger (Manhunt 2 + GTA San Andreas) | in progress 2026-12-21, extending mh2-crashlog-tool | not claimed built/tested/published |
 
 ## First documented custom intro swap on PS3's PS2 emulator (2026-12-20)
 

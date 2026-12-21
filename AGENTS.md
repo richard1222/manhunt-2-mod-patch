@@ -8,25 +8,32 @@ This repo contains tools and documentation only. No game files.
 1. `llms.txt` — machine-readable index of everything.
 2. `README.md` top section — status table and repository map. The
    original patch-layer documentation is preserved below it verbatim.
-3. `docs/PS2-RESTORATION-2026-12.md` — December 2026 restoration:
+3. `docs/CURRENT-STATE-2026-12-21.md` — current honest status (Stage 42
+   staged only, keep iterating). The 2026-12-20 page is history.
+4. `docs/PS2-RESTORATION-2026-12.md` — December 2026 restoration:
    seven stages, unlock-all, Stage 9 rating removal, puppet/Saber
    variants, boundaries, credits.
-4. `docs/convert-audit/` — five lane reports before proposing any
+5. `docs/convert-audit/` — five lane reports before proposing any
    cross-platform conversion. Verdicts there are evidence-based;
    do not re-litigate without new evidence.
-5. `CUTCONTENT_*.md` — earlier cut-content field notes.
+6. `CUTCONTENT_*.md` — earlier cut-content field notes.
 
 ## Status honesty (critical)
 
 - "Built", "staged", "installed", "hash-verified" are offline/console
   byte claims. "Working/fixed" requires the owner's hardware test.
-- As of 2026-12-20: Stage 9 (rating removed + unlock-all) is installed
-  and hash-verified on the owner's PS3; hardware test PENDING.
-  Puppet variant staged/installing; Saber skin staged; Leo-puppet +
-  Danny-Saber variant building. None is hardware-verified.
-- Hardware-confirmed items are only: red-filter removal, level list.
-- Bisect order: rating removed first. If a failure is reported next,
-  the Mercy/civilian ending comes out. Not before.
+- As of 2026-12-21: Stage 42 is staged only, NOT installed, NOT
+  PS3-verified. The owner chose to keep iterating rather than install.
+  Safe House cutscene face root cause was flattened head vertices;
+  repaired exact copies render a face, but the cutscene camera never
+  clearly shows it — proof is the exact-copy render. Leo gun-in-hand /
+  Tommy firing unproven. Desert Eagle dropped. Secret levels are
+  retail-donor recreations, staged. Intro audio redo staged/unproven.
+  Real-time error logger (Manhunt 2 + GTA San Andreas) in progress —
+  do not claim it built/tested/published until verified.
+- Hardware-confirmed items are only: red-filter removal, level list,
+  unlock-all, custom intro playing/loading on PS3 netemu.
+- Mercy stays unless the owner's test shows it is an issue.
 
 ## Build rules
 
@@ -70,7 +77,7 @@ This repo contains tools and documentation only. No game files.
 | 2 | stage2_build_civvy.py | Commented Civvy spawn re-enabled (Safe House) |
 | 3 | stage3_build_dumpster.py | Dumpster EnvExec pair moved to auditorium |
 | 4 | stage4_build_rating.py | Authored rating page (removed in Stage 9) |
-| 5 | stage5_build_deagle.py | Desert Eagle grafted into Safe House |
+| 5 | stage5_build_deagle.py | Desert Eagle graft (HISTORY — dropped 2026-12-20) |
 | 6 | stage6_build_vending.py | Authored vending execution |
 | 7 | stage7_build_ending.py | Authored Mercy kill/spare ending |
 | 8 | (ledger only) | Unlock-all: scene gate forced return 1 |
@@ -81,7 +88,7 @@ This repo contains tools and documentation only. No game files.
 ## Test checklist (owner hardware test)
 
 Player 1, Cobra on, launch from PS2ISO. Safe House first: Civvy,
-dumpster + vending in auditorium, Desert Eagle instead of revolver.
+dumpster + vending in auditorium. (Desert Eagle dropped — do not test for it.)
 Decapitation outside the two original levels. Scene Selection: all
 16 episodes selectable, load a late episode. Finish an episode: no
 rating page; Mercy link on completed-save page. Fresh playthrough

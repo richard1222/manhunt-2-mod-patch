@@ -9,12 +9,15 @@ Start: [../llms.txt](../llms.txt) · [../AGENTS.md](../AGENTS.md) ·
   cumulative stages, unlock-all, Stage 9 rating removal, puppet and
   Saber variants, install/test status, boundaries, credits.
 
-## Current state (late 2026-12-20)
+## Current state (2026-12-21)
 
-- [CURRENT-STATE-2026-12-20.md](CURRENT-STATE-2026-12-20.md) — detailed
-  honest status: seven stages, Mercy ending, unlock-all confirmed, rating
-  removed, Renai intro confirmed, Saber true-model v1-v5, mobster Leo,
-  usable Tommy gun in progress, Stage 14, weapons audit.
+- [CURRENT-STATE-2026-12-21.md](CURRENT-STATE-2026-12-21.md) — detailed
+  honest status: Stage 42 staged only / keep iterating, Safe House face
+  root cause + proof limits, Saber/Leo/Tommy status, Desert Eagle
+  dropped, secret levels, intro audio unproven, error logger in progress.
+- [RELEASE-v2.1.md](RELEASE-v2.1.md) — v2.1 tools download notes.
+- [CURRENT-STATE-2026-12-20.md](CURRENT-STATE-2026-12-20.md) — previous
+  status page, kept as history.
 
 ## Conversion audit (2026-12-20)
 

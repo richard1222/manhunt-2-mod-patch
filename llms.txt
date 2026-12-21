@@ -1,6 +1,6 @@
 # Manhunt 2 (PS2) mod patch
 
-> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 seven-stage cut-content restoration derived from the owner's retail disc or authored original, unlock-all levels, rating screen removed (Stage 9 installed and hash-verified on PS3, hardware test pending), Stage 12 dirty-hobo Leo puppet + Danny Saber (installed), Stage 13 custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator), Stage 14 built/staged not installed, unlock-all hardware-confirmed, Saber true-model swap v5 (clean authored body, legs/arms/upper-body fixes, in-engine cutscene copies replaced, PSS movie cutscenes cannot change, JustNerro CC-BY, v5 untested), mobster Leo (fedora/pinstripe/Tommy gun in hand, puppet direction dropped), usable Tommy gun building/testing in PCSX2 (not claimed working). No game files published; tools and documentation only; bring your own copy of the game and your own intro clip.
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 cut-content restoration derived from the owner's retail disc or authored original, unlock-all (hardware-confirmed), custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator, narrow search-based claim), Saber true-model swap and mobster Leo with Tommy gun at Stage 42 STAGED ONLY (not installed, not PS3-verified; owner chose 2026-12-21 to keep iterating), Safe House cutscene face root cause found (flattened head vertices) and repaired in exact copies with camera proof limits, Desert Eagle dropped, secret-level retail-donor recreations staged, intro audio redo staged/unproven, real-time error logger for Manhunt 2 + GTA San Andreas in progress (not claimed built/tested/published). No game files published; tools and documentation only; bring your own copy.
 
 ## Start here
 
@@ -10,7 +10,9 @@
 
 ## Restoration (December 2026)
 
-- [docs/CURRENT-STATE-2026-12-20.md](docs/CURRENT-STATE-2026-12-20.md): detailed current state late 2026-12-20 — seven stages, Mercy exact text/limits, unlock-all confirmed, rating removed, Renai intro confirmed, Saber v1-v5, mobster Leo, usable Tommy in progress, Stage 14, weapons audit, first-documented combo claim pending hardware test
+- [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md): detailed current state 2026-12-21 — Stage 42 staged only/keep iterating, Safe House face root cause + proof limits, Saber/Leo/Tommy status, Desert Eagle dropped, secret levels, intro audio unproven, error logger in progress
+- [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md): v2.1 tools download notes (Python scripts, no .exe, no game files)
+- [docs/CURRENT-STATE-2026-12-20.md](docs/CURRENT-STATE-2026-12-20.md): previous current-state page, kept as history
 - [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md): seven cumulative stages (decapitation, Civvy innocent NPC, dumpster execution, rating screen, Desert Eagle graft, authored vending execution, authored Mercy ending), unlock-all, Stage 9 rating removal, puppet and Saber variants, install/test status, boundaries, credits
 - [docs/convert-audit/skins-models.md](docs/convert-audit/skins-models.md): skin conversion proven offline, model conversion possible-with-limits
 - [docs/convert-audit/cutscenes.md](docs/convert-audit/cutscenes.md): PSS movie swap; custom muxer hardware acceptance CONFIRMED 2026-12-20 (Stage 13)
@@ -28,11 +30,14 @@
 - [tools/ps2-restoration/stage2_build_civvy.py](tools/ps2-restoration/stage2_build_civvy.py): Stage 2, Civvy innocent NPC re-enable
 - [tools/ps2-restoration/stage3_build_dumpster.py](tools/ps2-restoration/stage3_build_dumpster.py): Stage 3, dumpster execution placement
 - [tools/ps2-restoration/stage4_build_rating.py](tools/ps2-restoration/stage4_build_rating.py): Stage 4, rating screen page (removed again in Stage 9)
-- [tools/ps2-restoration/stage5_build_deagle.py](tools/ps2-restoration/stage5_build_deagle.py): Stage 5, Desert Eagle graft into Safe House
+- [tools/ps2-restoration/stage5_build_deagle.py](tools/ps2-restoration/stage5_build_deagle.py): Stage 5, Desert Eagle graft (HISTORY ONLY — Desert Eagle dropped 2026-12-20, not a current feature)
 - [tools/ps2-restoration/stage6_build_vending.py](tools/ps2-restoration/stage6_build_vending.py): Stage 6, authored vending machine execution
 - [tools/ps2-restoration/stage7_build_ending.py](tools/ps2-restoration/stage7_build_ending.py): Stage 7, authored Mercy ending
 - [tools/ps2-restoration/pss_mux.py](tools/ps2-restoration/pss_mux.py): custom PSS cutscene muxer prototype
 - [tools/ps2-restoration/swap_prototype.py](tools/ps2-restoration/swap_prototype.py): cutscene directory-swap prototype
+- [tools/ps2-restoration/stage40_build.py](tools/ps2-restoration/stage40_build.py): Stage 40 Saber hands/face build (staged only)
+- [tools/ps2-restoration/stage41_build.py](tools/ps2-restoration/stage41_build.py): Stage 41 Saber quality build (staged only)
+- [tools/ps2-restoration/stage42_build.py](tools/ps2-restoration/stage42_build.py): Stage 42 Safe House cutscene face repair build (staged only, not installed)
 
 ## Research notes
 

@@ -1,6 +1,6 @@
 # Manhunt 2 (PS2) mod patch
 
-> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 cut-content restoration derived from the owner's retail disc or authored original, unlock-all (hardware-confirmed), custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator, narrow search-based claim), Saber true-model swap and mobster Leo with Tommy gun at Stage 42 STAGED ONLY (not installed, not PS3-verified; owner chose 2026-12-21 to keep iterating), Safe House cutscene face root cause found (flattened head vertices) and repaired in exact copies with camera proof limits, Desert Eagle dropped, secret-level retail-donor recreations staged, intro audio redo staged/unproven, real-time error logger for Manhunt 2 + GTA San Andreas in progress (not claimed built/tested/published). No game files published; tools and documentation only; bring your own copy.
+> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with Muse: data-only patch layers (red-filter removal, level list, hardware-confirmed) plus a December 2026 cut-content restoration derived from the owner's retail disc or authored original, unlock-all (hardware-confirmed), custom intro movie swap HARDWARE-CONFIRMED on PS3 PS2 netemu 2026-12-20 (first documented custom intro swap on PS3's PS2 emulator, narrow search-based claim), Stage 70 new no-armor Saber body (Quaternius CC0) + head/face fix, bonus levels removed, installed hash-verified on PS3 and confirmed works fine by Richard 2026-12-21, Safe House cutscene face root cause found (flattened head vertices) and repaired in exact copies with camera proof limits, Desert Eagle dropped, secret-level retail-donor recreations staged, intro audio redo staged/unproven, real-time error logger for Manhunt 2 + GTA San Andreas in progress (not claimed built/tested/published). No game files published; tools and documentation only; bring your own copy.
 
 ## Start here
 
@@ -11,7 +11,8 @@
 ## Restoration (December 2026)
 
 - [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md): detailed current state 2026-12-21 — Stage 42 staged only/keep iterating, Safe House face root cause + proof limits, Saber/Leo/Tommy status, Desert Eagle dropped, secret levels, intro audio unproven, error logger in progress
-- [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md): v2.1 tools download notes (Python scripts, no .exe, no game files)
+- [docs/RELEASE-v2.2.md](docs/RELEASE-v2.2.md): v2.2 Stage 70 PS3-confirmed notes, known flaws
+- [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md): v2.1 tools download notes (history)
 - [docs/CURRENT-STATE-2026-12-20.md](docs/CURRENT-STATE-2026-12-20.md): previous current-state page, kept as history
 - [docs/PS2-RESTORATION-2026-12.md](docs/PS2-RESTORATION-2026-12.md): seven cumulative stages (decapitation, Civvy innocent NPC, dumpster execution, rating screen, Desert Eagle graft, authored vending execution, authored Mercy ending), unlock-all, Stage 9 rating removal, puppet and Saber variants, install/test status, boundaries, credits
 - [docs/convert-audit/skins-models.md](docs/convert-audit/skins-models.md): skin conversion proven offline, model conversion possible-with-limits
@@ -37,7 +38,10 @@
 - [tools/ps2-restoration/swap_prototype.py](tools/ps2-restoration/swap_prototype.py): cutscene directory-swap prototype
 - [tools/ps2-restoration/stage40_build.py](tools/ps2-restoration/stage40_build.py): Stage 40 Saber hands/face build (staged only)
 - [tools/ps2-restoration/stage41_build.py](tools/ps2-restoration/stage41_build.py): Stage 41 Saber quality build (staged only)
-- [tools/ps2-restoration/stage42_build.py](tools/ps2-restoration/stage42_build.py): Stage 42 Safe House cutscene face repair build (staged only, not installed)
+- [tools/ps2-restoration/stage42_build.py](tools/ps2-restoration/stage42_build.py): Stage 42 Safe House cutscene face repair build (history)
+- [tools/ps2-restoration/stage67_build_quaternius_nobonus.py](tools/ps2-restoration/stage67_build_quaternius_nobonus.py): Stage 67 Quaternius no-armor body + bonus removal
+- [tools/ps2-restoration/stage70_build_headface.py](tools/ps2-restoration/stage70_build_headface.py): Stage 70 head/face build
+- [tools/ps2-restoration/stage70_splice.py](tools/ps2-restoration/stage70_splice.py): Stage 70 splice
 
 ## Research notes
 

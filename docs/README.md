@@ -15,7 +15,8 @@ Start: [../llms.txt](../llms.txt) · [../AGENTS.md](../AGENTS.md) ·
   honest status: Stage 42 staged only / keep iterating, Safe House face
   root cause + proof limits, Saber/Leo/Tommy status, Desert Eagle
   dropped, secret levels, intro audio unproven, error logger in progress.
-- [RELEASE-v2.1.md](RELEASE-v2.1.md) — v2.1 tools download notes.
+- [RELEASE-v2.2.md](RELEASE-v2.2.md) — v2.2 Stage 70 PS3-confirmed notes.
+- [RELEASE-v2.1.md](RELEASE-v2.1.md) — v2.1 tools download notes (history).
 - [CURRENT-STATE-2026-12-20.md](CURRENT-STATE-2026-12-20.md) — previous
   status page, kept as history.
 

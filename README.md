@@ -1,9 +1,52 @@
 ![Platform](https://img.shields.io/badge/Platform-PS2-blue)
 ![Region](https://img.shields.io/badge/Region-USA-green)
 ![Serial](https://img.shields.io/badge/Serial-SLUS__216.13-orange)
-![Status](https://img.shields.io/badge/Status-Intro_hardware_confirmed-brightgreen)
+![Status](https://img.shields.io/badge/Status-Stage70_PS3_confirmed_by_owner-brightgreen)
 
 # Manhunt 2 (PS2) mod patch — agent entry point
+
+## Stage 70 — PS3-confirmed by Richard (2026-12-21)
+
+Richard installed Stage 70 on his PS3 (hash-verified transfer, previous
+copy backed up) and confirmed: **"it works fine."** That is the owner's
+hardware verdict for this build — not a claim every feature is perfect.
+
+- **New no-armor Saber body:** the armored JustNerro body (rigid pauldron
+  slabs / huge shoulders, arms and hands that did not fit Danny) was
+  replaced with a slim Quaternius Universal Base Characters body (CC0,
+  Superhero Female, slimmed, dress only, no armor) fitted to Danny's
+  skeleton, keeping Saber's blonde hair, blue dress and green eyes.
+  JustNerro CC-BY head/face lineage and credit preserved; character IP
+  remains Type-Moon's, personal mod.
+- **Head/face fix (Stages 69-70):** head was crown-clamped, super small
+  and sunk into the body with chin at shoulder level. Raised/enlarged
+  on all 14 player DFF copies (gameplay + head-only cutscene copies),
+  crown domed, face repainted (symmetric green eyes, brows, nose,
+  mouth, fringe).
+- **Bonus levels removed:** all four retail-donor recreations (History
+  Museum, Sorority House, New House, Bonus 1) removed from the Relive
+  list at Richard's direction — they were retail-donor recreations, not
+  original cut levels; History froze and Bonus crashed on second load.
+  Clone folders remain on disc, unreachable/reversible.
+- **Desert Eagle:** back in Safe House from retail PS2 sources only;
+  in her right hand, HUD 18/9, fire-no-freeze confirmed by Richard
+  earlier (Stage 48 ammo-hook fix).
+- **Known flaws, honestly:** chin long/pointy, crown still flat-ish,
+  no distinct bun, hands still read dark blue, legs read blue tights,
+  aim-pose grip not proven in emulator, intro audio still bad on TV,
+  and the generic quit-to-Relive second-load crash is still unfixed
+  (`QUIT_TO_BROWSER_AFTER_TLB_FAULT`, first fault `pc=0x2c87b8
+  addr=0x49`). Fresh-boot levels play; second loads can crash to the
+  PS2 browser.
+- Stage 70 ISO (owner's copy, not published): 2,946,519,040 B,
+  SHA-256 `2df4fc24ebfbc3bc5aa7aeb3bdbaaed86e26e06468ae9c3fda23793c4e6b66d7`.
+- Error logger: mh2-crashlog-tool v1.3 live at
+  https://github.com/richard1222/mh2-crashlog-tool (PS2 emulator +
+  PS3 external observation; no EE injection/register read).
+- Credits: JustNerro (CC-BY Saber model), Quaternius (CC0 base body),
+  Richard / UnoModdingTeam. Discord: https://discord.gg/kxjXMva2NG
+  (unosdoppleganger).
+
 
 > Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with
 > Muse. Two bodies of work: (1) data-only patch layers (red-filter
@@ -26,16 +69,15 @@ not to do), [docs/README.md](docs/README.md) (documentation index),
 
 ## Download
 
-**[Latest release: v2.1 — December 2026 Restoration status + tools update](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.1)** — tools/scripts/docs package, no game files, Python scripts (no .exe). Full detailed notes: [docs/RELEASE-v2.1.md](docs/RELEASE-v2.1.md). Previous: [v2.0](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0) (notes superseded where they conflict), [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0). Note: v2.1 predates Stages 43-46 and the error logger below — it does not include them; this README status is newer than the v2.1 download.
+**[Latest release: v2.2 — Stage 70 PS3-confirmed, new no-armor Saber body, bonus levels removed](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.2)** — tools/scripts/docs package, no game files, Python scripts (no .exe). Full notes: [docs/RELEASE-v2.2.md](docs/RELEASE-v2.2.md). Previous: [v2.1](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.1), [v2.0](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v2.0), [v1.0 uncensor](https://github.com/richard1222/manhunt-2-mod-patch/releases/tag/v1.0).
 
 ## Status table (2026-12-21)
 
 Hardware-test honesty: "installed / hash-verified" means bytes verified
 on the owner's PS3. It does NOT mean working. The intro and unlock-all are
-hardware-confirmed. Stages 43-46 are staged only on Neptune, NOT
-installed on the PS3, and Richard said on 2026-12-21 not to put builds
-on the PS3 until everything is done.
-Nothing staged is claimed working until the owner's test passes.
+hardware-confirmed. Stage 70 was installed on Richard's PS3 hash-verified and Richard
+confirmed 2026-12-21 it works fine. Known flaws are listed in the
+Stage 70 section above; do not generalize that verdict to every feature.
 Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 
 | Item | State | Hardware test |
@@ -70,11 +112,13 @@ Detail: [docs/CURRENT-STATE-2026-12-21.md](docs/CURRENT-STATE-2026-12-21.md).
 | Intro audio | still sounds bad on TV — FAILED | retail-timing redo staged, NOT installed, unproven |
 | Stage 45 combined ISO | staged only on Neptune, NOT on PS3, SHA-256 c0a413e2b8e51c673e0f702299da2f09dca224d421667e3b8340020113699106 | pending; owner said no PS3 builds until everything is done (2026-12-21) |
 | Stage 46 Desert Eagle ISO | staged only on Neptune, NOT on PS3, SHA-256 77890dd953eb32142cd0c3685ce2f8e09453fba0b97ea9a3b115060e6308d69b; credits entry restored, gun components audited present from retail PS2 sources | pending; R1 fire freeze under investigation (also on retail-cheats control) |
-| Secret/deleted levels | no hidden level on disc; four retail-donor recreations staged/listed in Relive | History Museum hung in one emulator check |
+| Secret/deleted levels | four retail-donor recreations REMOVED from Relive in Stage 67-70 at owner's direction (not originals; History froze, Bonus second-load crashed) | removed in PS3-confirmed Stage 70 |
 | Usable Tommy gun (SMG graft, Leo level) | in cumulative build; texture dark in-room | Leo gun-in-hand/firing unproven |
 | Conversion audit (skins/models/cutscenes/plugins) | documented | n/a |
 | Restoration Analyzer v0.22 | private, synthetic tests only | real ISOs untested |
-| Real-time error logger (Manhunt 2 + GTA San Andreas) | built and tested 2026-12-21 on both games, extending mh2-crashlog-tool: live PCSX2 log watcher + PINE memory watchpoints (polling); NO EE code injection, no register/PC read; not published | emulator-tested only |
+| Real-time error logger (Manhunt 2 + GTA San Andreas) | mh2-crashlog-tool v1.3 published 2026-12-21: live PCSX2 log watcher + PINE polling, PS3 external observation; NO EE code injection, no register/PC read | emulator + PS3 read-only tested |
+
+| Stage 70 new no-armor Saber body + head/face fix + bonus removal | installed hash-verified on PS3 | **CONFIRMED works fine by Richard 2026-12-21**; known flaws above |
 
 ## First documented custom intro swap on PS3's PS2 emulator (2026-12-20)
 
@@ -133,7 +177,7 @@ Never claim absolute "first in the world" without "documented based on
 search" and these exclusions. Claim lands only after Leo looks finished
 and hardware/full-playthrough tests pass.
 
-Saber model credit: JustNerro (CC-BY, Sketchfab), supplied by Richard.
+Saber model credits: JustNerro (CC-BY, Sketchfab, head/face lineage) and Quaternius Universal Base Characters (CC0, Stage 67-70 body).
 Character IP remains Type-Moon's; personal mod. Discord:
 https://discord.gg/kxjXMva2NG
 

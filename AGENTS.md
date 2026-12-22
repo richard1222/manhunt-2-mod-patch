@@ -8,8 +8,8 @@ This repo contains tools and documentation only. No game files.
 1. `llms.txt` — machine-readable index of everything.
 2. `README.md` top section — status table and repository map. The
    original patch-layer documentation is preserved below it verbatim.
-3. `docs/CURRENT-STATE-2026-12-21.md` — current honest status (Stage 42
-   staged only, keep iterating). The 2026-12-20 page is history.
+3. `docs/CURRENT-STATE-2026-12-21.md` — current honest status (Stage 70
+   PS3-confirmed by Richard 2026-12-21, known flaws listed). The 2026-12-20 page is history.
 4. `docs/PS2-RESTORATION-2026-12.md` — December 2026 restoration:
    seven stages, unlock-all, Stage 9 rating removal, puppet/Saber
    variants, boundaries, credits.
@@ -22,8 +22,10 @@ This repo contains tools and documentation only. No game files.
 
 - "Built", "staged", "installed", "hash-verified" are offline/console
   byte claims. "Working/fixed" requires the owner's hardware test.
-- As of 2026-12-21: Stage 42 is staged only, NOT installed, NOT
-  PS3-verified. The owner chose to keep iterating rather than install.
+- As of 2026-12-21 evening: Stage 70 installed hash-verified on PS3,
+  Richard confirmed it works fine. New no-armor Quaternius CC0 Saber
+  body, head/face fix, bonus levels removed. Known flaws: chin
+  long/pointy, hands dark blue, legs blue tights, second-load crash.
   Safe House cutscene face root cause was flattened head vertices;
   repaired exact copies render a face, but the cutscene camera never
   clearly shows it — proof is the exact-copy render. Leo gun-in-hand /

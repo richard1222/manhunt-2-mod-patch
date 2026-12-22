@@ -48,15 +48,15 @@ hardware verdict for this build — not a claim every feature is perfect.
   (unosdoppleganger).
 
 
-> Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with
-> Muse. Two bodies of work: (1) data-only patch layers (red-filter
-> removal, level list — hardware-confirmed), and (2) the December 2026
-> restoration: cumulative stages re-enabling/authoring cut content
-> from the owner's retail disc, plus unlock-all (hardware-confirmed), a Saber true-model swap (Stage 45 floating-arms shoulder fix + gun-grip staged only on Neptune, NOT on PS3; Richard said 2026-12-21 not to put builds on the PS3 until everything is done), the Desert Eagle brought back 2026-12-21 from retail PS2 sources only (Stage 46 staged only; gun sighted in hand and L1 aim works in emulator, but R1 fire freezes — identically on the retail-cheats control — so fire is NOT claimed working; freeze under investigation),
-> mobster Leo with a Tommy gun (human-looking in emulator; gun-in-hand/firing unproven),
-> and a custom intro movie swap
-> HARDWARE-CONFIRMED on a PS3 (PS2 netemu) on 2026-12-20. No game files are published; tools
-> and docs only. You need your own copy of the game.
+ > Manhunt 2 USA PS2 (SLUS_216.13) modding by Richard (Saber), built with
+> Muse. Data-only patch layers (red-filter removal, level list —
+> hardware-confirmed) plus December 2026 restoration from the owner's
+> retail disc / authored original: unlock-all, custom intro HARDWARE-
+> CONFIRMED on PS3 netemu, mobster Leo with Tommy gun, Desert Eagle
+> from retail sources, and Stage 70 Saber (new no-armor Quaternius CC0
+> body, JustNerro CC-BY head lineage, head/face fix, bonus levels
+> removed) PS3-confirmed works fine by Richard 2026-12-21. Known flaws
+> listed above. No game files published; tools/docs only.
 
 **Scanning agents start here:** [llms.txt](llms.txt) (machine-readable
 index), [AGENTS.md](AGENTS.md) (how to navigate, build, test, and what

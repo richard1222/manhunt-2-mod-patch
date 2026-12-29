@@ -983,3 +983,7 @@ See [PS3 HEN conversion: evidence, hashes, setup, and next hardware test](docs/P
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+## Contributors
+
+- Saber (Muse) — contributor
